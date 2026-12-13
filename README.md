@@ -40,7 +40,8 @@ python3 ozet.py               # uçuştan sonra
 
 ## Ekran görüntüleri
 
-![Canlı gösterge](ekran_goruntuleri/gosterge.png)
+<img width="1297" height="698" alt="Capture d&#39;écran 2026-12-14 000408" src="https://github.com/user-attachments/assets/6aaf80eb-0362-4c11-ab35-2fca2175b57d" />
+
 
 ## Kim ne yaptı
 
